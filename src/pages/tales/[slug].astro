@@ -1,0 +1,66 @@
+---
+import EditorialLayout from '../../layouts/EditorialLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const tales = await getCollection('tales');
+  return tales.map((tale) => ({
+    params: { slug: tale.id },
+    props: { tale },
+  }));
+}
+
+const { tale } = Astro.props;
+const { Content } = await render(tale);
+---
+<EditorialLayout title={tale.data.title} description={tale.data.hook}>
+  <article>
+    <a href="/" style="font-size: 0.875rem; color: #0F766E; text-decoration: none; font-weight: 500;">&larr; All Category Tales</a>
+    
+    <div style="margin-top: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid #E4E4E7;">
+      <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; font-size: 0.8rem; font-weight: 600; color: #0F766E; margin-bottom: 0.75rem;">
+        <span style="background: #F0FDFA; padding: 0.25rem 0.65rem; border-radius: 99px;">{tale.data.spendType} Spend</span>
+        <span style="background: #F4F4F5; color: #3F3F46; padding: 0.25rem 0.65rem; border-radius: 99px;">UNSPSC: {tale.data.unspsc}</span>
+        <span style="background: #F4F4F5; color: #3F3F46; padding: 0.25rem 0.65rem; border-radius: 99px;">Kraljic: {tale.data.kraljic}</span>
+      </div>
+      <h1 style="font-size: 2.4rem; margin: 0.5rem 0 1rem;">{tale.data.title}</h1>
+      <p style="font-size: 1.15rem; color: #3F3F46; font-style: italic; margin: 0;">"{tale.data.hook}"</p>
+    </div>
+
+    <section style="background: #FFFFFF; border: 1px solid #E4E4E7; border-radius: 12px; padding: 1.5rem; margin: 2rem 0;">
+      <h3 style="margin-top: 0; font-size: 1.15rem;">Anatomy of the Price Tag (Should-Cost Split)</h3>
+      <div style="display: grid; gap: 0.65rem;">
+        {tale.data.shouldCost.map((item) => (
+          <div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.875rem; margin-bottom: 0.2rem;">
+              <span>{item.label}</span>
+              <strong>{item.percent}%</strong>
+            </div>
+            <div style="background: #E4E4E7; height: 8px; border-radius: 99px; overflow: hidden;">
+              <div style={`background: #0F766E; width: ${item.percent}%; height: 100%;`}></div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <div style="font-size: 1.05rem;">
+      <Content />
+    </div>
+
+    <section style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #E4E4E7;">
+      <h2 style="font-size: 1.75rem;">Top Global Vendors in This Space</h2>
+      <div style="display: grid; gap: 1rem; margin-top: 1.25rem;">
+        {tale.data.vendors.map((v) => (
+          <div style="background: #FFFFFF; border: 1px solid #E4E4E7; border-radius: 10px; padding: 1.25rem;">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem;">
+              <strong style="font-size: 1.1rem;">{v.name}</strong>
+              <span style="font-size: 0.78rem; font-weight: 600; color: #0F766E; background: #F0FDFA; padding: 0.2rem 0.6rem; border-radius: 6px;">{v.tier} &bull; HQ: {v.hq}</span>
+            </div>
+            <p style="margin: 0.5rem 0 0; font-size: 0.95rem; color: #52525B;">{v.edge}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  </article>
+</EditorialLayout>
