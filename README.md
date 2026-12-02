@@ -1,9 +1,25 @@
-# Spend Tales v1
+# Spend Tales Contingent Labor: Product Polish + Tools
 
-Static GitHub Pages website for procurement category intelligence.
+Upload the CONTENTS of this package to the repository root, preserving folders.
 
-## Deploy
-Upload all files and folders to the root of the `main` branch in `spendtales/spendtales.github.io`. In Settings > Pages choose `Deploy from a branch`, `main`, and `/(root)`.
+## Public UX changes
+- Removes visible version and release language.
+- Reduces hero height.
+- Adds category navigator and clear home paths.
+- Keeps glossary and methodology at the end.
 
-## Local preview
-Run `python -m http.server 8000` from this folder and open `http://localhost:8000`.
+## Interactive tools
+- Total cost calculator
+- Supplier bid comparator
+- MSP/VMS decision tool
+- Scenario-specific scorecard builder
+- Negotiation planner
+
+## Files
+- `assets/contingent-labor.css`
+- `assets/contingent-labor-tools.js`
+- `categories/contingent-labor/index.html`
+- `categories/temporary-staffing.html`
+
+No deployment workflow change is required.
+Suggested commit: `Polish Contingent Labor experience and add procurement tools`
