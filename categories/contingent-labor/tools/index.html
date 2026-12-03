@@ -1,1 +1,518 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contingent Labor Tools | Spend Tales</title><link rel="stylesheet" href="/assets/css/global.css"><link rel="stylesheet" href="/assets/css/tools.css"><link rel="stylesheet" href="/assets/css/responsive.css"></head><body><header class="site-header"><div class="wrap nav"><a class="brand" href="/"><span class="brand-mark">ST</span><span>Spend Tales<small>PROCUREMENT, DECODED.</small></span></a><nav><a href="/categories/contingent-labor/">← Contingent Labor</a></nav></div></header><main><section class="tool-hero"><div class="wrap"><div class="eyebrow">CONTINGENT LABOR · PRACTITIONER LAB</div><h1>Tools & Calculators</h1><p>Calculate cost, compare supplier bids, test operating models, build rate cards, score suppliers and prepare negotiation without leaving the browser.</p></div></section><section class="section"><div class="wrap"><div class="tool-nav" id="tool-nav"><button class="active" data-tool="cost">Cost Calculator</button><button data-tool="compare">Bid Comparator</button><button data-tool="decision">MSP/VMS Decision</button><button data-tool="rate">Rate Card Builder</button><button data-tool="score">Supplier Scorecard</button><button data-tool="negotiate">Negotiation Planner</button></div><div id="tool-stage"></div><div class="download-panel"><div><h2>Need the full sourcing model?</h2><p>Download the Excel toolkit for spend diagnostics, FX normalization, rate cards, bid normalization, RFP scoring and negotiation planning.</p></div><a class="btn lime" href="/downloads/contingent-labor/Spend_Tales_Contingent_Labor_Toolkit.xlsx">↓ Download Excel Toolkit</a></div></div></section></main><script src="/assets/js/tools.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  >
+
+  <meta
+    name="description"
+    content="Interactive Contingent Labor procurement calculators, supplier-comparison models, rate-card tools and negotiation resources."
+  >
+
+  <title>
+    Contingent Labor Tools | Spend Tales
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="/assets/css/global.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="/assets/css/tools.css"
+  >
+
+  <link
+    rel="stylesheet"
+    href="/assets/css/responsive.css"
+  >
+</head>
+
+
+<body id="top">
+
+  <!-- ==========================================
+       HEADER
+       ========================================== -->
+
+  <header class="site-header">
+
+    <div class="wrap nav">
+
+      <!-- Spend Tales brand -->
+
+      <a
+        class="brand"
+        href="/"
+      >
+
+        <span class="brand-mark">
+          ST
+        </span>
+
+        <span>
+          Spend Tales
+
+          <small>
+            PROCUREMENT, DECODED.
+          </small>
+        </span>
+
+      </a>
+
+
+      <!-- Mobile navigation button -->
+
+      <button
+        class="mobile-nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Open navigation"
+      >
+
+        <span
+          class="mobile-nav-icon"
+          aria-hidden="true"
+        >
+          <span></span>
+        </span>
+
+      </button>
+
+
+      <!-- Primary navigation -->
+
+      <nav
+        id="primary-navigation"
+        aria-label="Primary navigation"
+      >
+
+        <a href="/categories/">
+          Explore Categories
+        </a>
+
+        <a
+          href="/categories/contingent-labor/tools/"
+          aria-current="page"
+        >
+          Tools
+        </a>
+
+        <a href="/about.html">
+          About
+        </a>
+
+      </nav>
+
+    </div>
+
+  </header>
+
+
+  <main>
+
+    <!-- ==========================================
+         TOOL PAGE HERO
+         ========================================== -->
+
+    <section class="tool-hero">
+
+      <div class="wrap">
+
+        <div class="eyebrow">
+          Contingent Labor · Practitioner Lab
+        </div>
+
+        <h1>
+          Tools &amp; Calculators
+        </h1>
+
+        <p>
+          Calculate cost, compare supplier bids, assess programme
+          operating models, build rate cards, evaluate suppliers and
+          prepare negotiation without leaving the browser.
+        </p>
+
+
+        <div class="category-tool-actions">
+
+          <a
+            class="btn light"
+            href="/categories/contingent-labor/"
+          >
+            ← Back to Contingent Labor
+          </a>
+
+          <a
+            class="btn lime"
+            href="/downloads/contingent-labor/Spend_Tales_Contingent_Labor_Toolkit.xlsx"
+            download
+          >
+            ↓ Download Excel Toolkit
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         INTERACTIVE TOOL WORKSPACE
+         ========================================== -->
+
+    <section class="section">
+
+      <div class="wrap">
+
+        <div class="eyebrow green">
+          Interactive procurement tools
+        </div>
+
+        <h2>
+          Select a tool.
+        </h2>
+
+        <p class="lead dark-text">
+          Use the browser tools for rapid analysis and sourcing
+          preparation. For detailed spend analysis, currency
+          normalization and supplier-evaluation models, use the
+          downloadable Excel toolkit.
+        </p>
+
+
+        <!-- Tool navigation -->
+
+        <div
+          class="tool-nav"
+          id="tool-nav"
+          aria-label="Contingent Labor tool selection"
+        >
+
+          <button
+            class="active"
+            type="button"
+            data-tool="cost"
+          >
+            Cost Calculator
+          </button>
+
+          <button
+            type="button"
+            data-tool="compare"
+          >
+            Bid Comparator
+          </button>
+
+          <button
+            type="button"
+            data-tool="decision"
+          >
+            MSP/VMS Decision
+          </button>
+
+          <button
+            type="button"
+            data-tool="rate"
+          >
+            Rate Card Builder
+          </button>
+
+          <button
+            type="button"
+            data-tool="score"
+          >
+            Supplier Scorecard
+          </button>
+
+          <button
+            type="button"
+            data-tool="negotiate"
+          >
+            Negotiation Planner
+          </button>
+
+        </div>
+
+
+        <!--
+          tools.js renders the selected calculator or tool
+          inside this container.
+        -->
+
+        <div
+          id="tool-stage"
+          aria-live="polite"
+        ></div>
+
+
+        <!-- ======================================
+             DOWNLOADABLE EXCEL TOOLKIT
+             ====================================== -->
+
+        <article class="download-panel">
+
+          <div>
+
+            <div class="eyebrow">
+              Downloadable practitioner toolkit
+            </div>
+
+            <h2>
+              Need the full sourcing model?
+            </h2>
+
+            <p>
+              Download the Excel toolkit for spend diagnostics,
+              assumptions and FX controls, rate-card development,
+              bid normalization, RFP scoring and negotiation planning.
+            </p>
+
+
+            <div class="toolkit-items">
+
+              <span>Spend Analysis</span>
+              <span>Assumptions / FX</span>
+              <span>Spend Dashboard</span>
+              <span>Rate Card Builder</span>
+              <span>Bid Normalization</span>
+              <span>RFP Scorecard</span>
+              <span>Negotiation Planner</span>
+              <span>Data Dictionary</span>
+
+            </div>
+
+          </div>
+
+
+          <div class="toolkit-download-action">
+
+            <a
+              class="btn lime"
+              href="/downloads/contingent-labor/Spend_Tales_Contingent_Labor_Toolkit.xlsx"
+              download
+            >
+              ↓ Download Excel Toolkit
+            </a>
+
+            <small>
+              The workbook contains illustrative sample data.
+              Update FX rates and validate commercial, tax,
+              employment and jurisdiction-specific assumptions
+              before use.
+            </small>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         USAGE GUIDANCE
+         ========================================== -->
+
+    <section class="section alt">
+
+      <div class="wrap">
+
+        <div class="eyebrow green">
+          How to use these tools
+        </div>
+
+        <h2>
+          Start with the sourcing question.
+        </h2>
+
+
+        <div class="cards">
+
+          <article class="card">
+
+            <h3>
+              Understand total cost
+            </h3>
+
+            <p>
+              Use the Total Cost Calculator when supplier markup
+              alone does not explain the full annual cost of an
+              assignment.
+            </p>
+
+          </article>
+
+
+          <article class="card">
+
+            <h3>
+              Compare supplier bids
+            </h3>
+
+            <p>
+              Use the Bid Comparator when suppliers propose different
+              pay rates, markup percentages, programme fees or
+              pass-through costs.
+            </p>
+
+          </article>
+
+
+          <article class="card">
+
+            <h3>
+              Assess the operating model
+            </h3>
+
+            <p>
+              Use the MSP/VMS Decision Tool when programme size,
+              supplier complexity or internal capability creates
+              uncertainty about the right operating model.
+            </p>
+
+          </article>
+
+
+          <article class="card">
+
+            <h3>
+              Standardize commercial data
+            </h3>
+
+            <p>
+              Use the Rate Card Builder before comparing roles,
+              levels, locations, pay rates, markup and bill rates.
+            </p>
+
+          </article>
+
+
+          <article class="card">
+
+            <h3>
+              Evaluate providers
+            </h3>
+
+            <p>
+              Use the Supplier Scorecard to explore how evaluation
+              priorities change across IT staffing, industrial
+              staffing, healthcare and MSP sourcing.
+            </p>
+
+          </article>
+
+
+          <article class="card">
+
+            <h3>
+              Prepare negotiation
+            </h3>
+
+            <p>
+              Use the Negotiation Planner to organize buyer
+              objectives, evidence, supplier interests, potential
+              trades and commercial controls.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         DISCLAIMER
+         ========================================== -->
+
+    <section class="section">
+
+      <div class="wrap">
+
+        <div class="tool-usage-note">
+
+          <strong>
+            Important
+          </strong>
+
+          <p>
+            Spend Tales tools are educational procurement models.
+            Results depend on the assumptions entered and should not
+            be treated as legal, tax, accounting, employment or
+            regulatory advice. Validate jurisdiction-specific
+            requirements and supplier commercial assumptions before
+            making sourcing or contracting decisions.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ==========================================
+       BACK TO TOP
+       ========================================== -->
+
+  <a
+    class="top-btn"
+    href="#top"
+    aria-label="Back to top"
+  >
+    ↑ Top
+  </a>
+
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+
+  <footer>
+
+    <div class="wrap">
+
+      <b>
+        Spend Tales
+      </b>
+
+      <p>
+        Procurement, decoded.
+      </p>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ==========================================
+       JAVASCRIPT
+
+       global.js:
+       shared mobile navigation
+
+       tools.js:
+       all six Contingent Labor tools
+       ========================================== -->
+
+  <script src="/assets/js/global.js"></script>
+
+  <script src="/assets/js/tools.js"></script>
+
+</body>
+
+</html>
