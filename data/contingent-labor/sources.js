@@ -1,0 +1,1 @@
+window.ST_SOURCES=[['Methodology','Provider names illustrate market roles and are not endorsements or rankings.'],['Currency','Market, supplier and regulatory facts should be revalidated for sourcing date and geography.'],['Tools','Calculators and workbook inputs are educational models; validate commercial, tax and legal assumptions.']];

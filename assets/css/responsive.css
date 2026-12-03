@@ -1,0 +1,1 @@
+@media(max-width:850px){.nav nav{display:none}.home-grid{grid-template-columns:1fr}.cards,.category-grid,.supplier-grid,.strategy-grid,.tool-grid{grid-template-columns:1fr 1fr}.feature-card{display:block}}@media(max-width:560px){.cards,.category-grid,.supplier-grid,.strategy-grid,.tool-grid,.mini-grid{grid-template-columns:1fr}.section{padding:50px 0}.home-hero{padding:60px 0}}

@@ -1,3 +1,9 @@
-# Master cumulative Contingent Labor release
-Upload the CONTENTS of this package to the repository root. This package replaces the current Contingent Labor page with one cumulative page containing category fundamentals, supplier intelligence, commercial content, strategy, sourcing, negotiation, governance and the corrected Excel toolkit.
-Suggested commit: `Deploy master cumulative Contingent Labor page`
+# Spend Tales
+Stable GitHub Pages architecture.
+
+## Safety rules
+- Root `index.html` is homepage only.
+- Category updates stay under `categories/<category>/` and `data/<category>/`.
+- Toolkit updates stay under `categories/<category>/tools/` and `downloads/<category>/`.
+- Never include root `index.html` in category/tool-only patches.
+- Global visual changes belong under `assets/`.

@@ -1,0 +1,24 @@
+{
+  "tool": "artifact-validator",
+  "schemaVersion": "2.0",
+  "validatorVersion": "3.2.13",
+  "result": "valid",
+  "exitCode": 0,
+  "input": {
+    "path": "/mnt/data/spendtales-final-repository/downloads/contingent-labor/Spend_Tales_Contingent_Labor_Toolkit.xlsx",
+    "sha256": "71425e82c4b42cf875d9dcb122a08bc74bed4c4767795a6467e0b7baa72b0ed3",
+    "sizeBytes": 23910,
+    "kind": "xlsx"
+  },
+  "output": null,
+  "backup": null,
+  "repair": null,
+  "packageError": null,
+  "summary": {
+    "errorCount": 0,
+    "warningCount": 0,
+    "repairableCount": 0,
+    "issueCount": 0
+  },
+  "issues": []
+}
