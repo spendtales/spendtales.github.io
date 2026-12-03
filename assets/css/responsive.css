@@ -1,1 +1,296 @@
-@media(max-width:850px){.nav nav{display:none}.home-grid{grid-template-columns:1fr}.cards,.category-grid,.supplier-grid,.strategy-grid,.tool-grid{grid-template-columns:1fr 1fr}.feature-card{display:block}}@media(max-width:560px){.cards,.category-grid,.supplier-grid,.strategy-grid,.tool-grid,.mini-grid{grid-template-columns:1fr}.section{padding:50px 0}.home-hero{padding:60px 0}}
+/* =========================================================
+   SPEND TALES
+   Shared Responsive Behaviour
+   ========================================================= */
+
+
+/* =========================================================
+   MOBILE NAVIGATION BUTTON
+   Hidden by default on desktop
+   ========================================================= */
+
+.mobile-nav-toggle {
+  display: none;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  padding: 0;
+
+  border: 1px solid var(--line);
+  border-radius: 11px;
+
+  color: var(--deep);
+  background: #ffffff;
+
+  cursor: pointer;
+
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+
+.mobile-nav-toggle:hover {
+  border-color: #93c7b8;
+  background: #f1f7f4;
+}
+
+
+.mobile-nav-toggle:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 3px;
+}
+
+
+/* Hamburger icon */
+
+.mobile-nav-icon {
+  position: relative;
+
+  display: block;
+
+  width: 19px;
+  height: 14px;
+}
+
+
+.mobile-nav-icon::before,
+.mobile-nav-icon::after,
+.mobile-nav-icon span {
+  position: absolute;
+  left: 0;
+
+  width: 19px;
+  height: 2px;
+
+  border-radius: 4px;
+
+  background: var(--deep);
+
+  transition:
+    top 180ms ease,
+    transform 180ms ease,
+    opacity 180ms ease;
+}
+
+
+.mobile-nav-icon::before {
+  content: "";
+  top: 0;
+}
+
+
+.mobile-nav-icon span {
+  top: 6px;
+}
+
+
+.mobile-nav-icon::after {
+  content: "";
+  top: 12px;
+}
+
+
+/* Open-menu icon animation */
+
+.mobile-nav-toggle[aria-expanded="true"]
+.mobile-nav-icon::before {
+  top: 6px;
+  transform: rotate(45deg);
+}
+
+
+.mobile-nav-toggle[aria-expanded="true"]
+.mobile-nav-icon span {
+  opacity: 0;
+}
+
+
+.mobile-nav-toggle[aria-expanded="true"]
+.mobile-nav-icon::after {
+  top: 6px;
+  transform: rotate(-45deg);
+}
+
+
+/* =========================================================
+   TABLET / MOBILE
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+  /* -------------------------
+     Header
+     ------------------------- */
+
+  .nav {
+    position: relative;
+
+    min-height: 68px;
+  }
+
+
+  .mobile-nav-toggle {
+    display: inline-flex;
+  }
+
+
+  /*
+    IMPORTANT:
+    Old CSS simply hid .nav nav.
+    Now navigation becomes a dropdown.
+  */
+
+  .nav nav {
+    position: absolute;
+
+    top: calc(100% + 8px);
+    right: 22px;
+    left: 22px;
+
+    z-index: 100;
+
+    display: none;
+    flex-direction: column;
+
+    gap: 4px;
+
+    padding: 9px;
+
+    border: 1px solid var(--line);
+    border-radius: 15px;
+
+    background: #ffffff;
+
+    box-shadow:
+      0 18px 45px rgba(9, 44, 37, 0.15);
+  }
+
+
+  .nav nav.mobile-nav-open {
+    display: flex;
+  }
+
+
+  .nav nav a {
+    display: block;
+
+    width: 100%;
+
+    padding: 11px 12px;
+
+    border-radius: 9px;
+
+    color: var(--ink);
+
+    font-size: 14px;
+    font-weight: 800;
+  }
+
+
+  .nav nav a:hover,
+  .nav nav a:focus-visible {
+    color: var(--green);
+    background: #edf6f2;
+
+    outline: none;
+  }
+
+
+  .nav nav a[aria-current="page"] {
+    color: var(--green);
+    background: #e4f5ef;
+  }
+
+
+  /* -------------------------
+     Homepage
+     ------------------------- */
+
+  .home-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .feature-card {
+    display: block;
+  }
+
+
+  /* -------------------------
+     Shared grids
+     ------------------------- */
+
+  .cards,
+  .category-grid,
+  .supplier-grid,
+  .strategy-grid,
+  .tool-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 560px) {
+
+  .wrap {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+
+  .nav nav {
+    right: 16px;
+    left: 16px;
+  }
+
+
+  .brand {
+    gap: 8px;
+  }
+
+
+  .brand-mark {
+    width: 37px;
+    height: 37px;
+
+    font-size: 12px;
+  }
+
+
+  .brand small {
+    font-size: 8px;
+  }
+
+
+  .cards,
+  .category-grid,
+  .supplier-grid,
+  .strategy-grid,
+  .tool-grid,
+  .mini-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .section {
+    padding: 50px 0;
+  }
+
+
+  .home-hero {
+    padding: 60px 0;
+  }
+
+}
