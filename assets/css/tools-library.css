@@ -1,4 +1,629 @@
-/* Global procurement tools library styles; uses Spend Tales design tokens. */
-.tools-library-hero{background:linear-gradient(120deg,var(--deep) 0%,#075344 68%,var(--green) 100%);color:var(--white);padding:72px 0 66px}.tools-library-hero .eyebrow{color:var(--mint)}.tools-library-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-.04em;margin:12px 0 16px}.tools-library-lede{font-size:clamp(18px,2.4vw,23px);line-height:1.45;max-width:780px;color:#e3f1ec;margin:0 0 10px}.tools-library-support{font-size:15px;line-height:1.7;max-width:760px;color:#c5d9d2;margin:0}.section-heading-row{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:24px}.section-heading-row h2{margin:6px 0}.category-kicker{color:var(--muted);margin:0}.status-badge{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:8px 13px;border-radius:999px;font-size:11px;font-weight:900;letter-spacing:.07em;white-space:nowrap}.status-live{background:#e2f5e9;color:#075b48;border:1px solid #c7e9d4}.status-planned{background:#fff3d6;color:#745717;border:1px solid #e8d8a8}.tool-library-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.tool-library-card{position:relative;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(9,44,37,.045);min-width:0}.tool-library-card h3{margin:12px 0 8px;font-size:18px;color:var(--ink)}.tool-library-card p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}.tool-number{display:inline-grid;place-items:center;width:34px;height:30px;border-radius:9px;background:#e8f5ee;color:var(--green);font-size:11px;font-weight:900}.category-tool-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 30px}.category-tool-actions .btn,.toolkit-download-card .btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;line-height:1.35}.toolkit-download-card{display:flex;align-items:center;justify-content:space-between;gap:24px;background:#edf6f1;border:1px solid #d5e8dc;border-radius:20px;padding:25px}.toolkit-download-card h3{margin:6px 0 8px}.toolkit-download-card p{max-width:760px;margin:0;color:var(--muted);line-height:1.6;font-size:14px}.planned-intro{max-width:720px;color:var(--muted);line-height:1.6}.planned-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}.planned-category-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(9,44,37,.04);min-width:0}.planned-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.planned-card-top h3{font-size:20px;margin:0 0 5px;overflow-wrap:anywhere}.planned-card-top p{color:var(--muted);font-size:13px;margin:0}.planned-category-card ul{margin:18px 0 0;padding:16px 0 0 19px;border-top:1px solid var(--line);color:#43534c;font-size:14px;line-height:1.85}.planned-category-card li{padding-left:2px}.planned-category-card li::marker{color:var(--green)}.tools-library-hero+.section,.section.alt{background:var(--paper)}.tools-library-hero+.section{background:var(--white)}.tools-library-hero a:focus-visible,.tool-library-card a:focus-visible,.category-tool-actions a:focus-visible,.toolkit-download-card a:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
-@media(max-width:850px){.tool-library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.planned-category-grid{grid-template-columns:1fr 1fr}.toolkit-download-card{align-items:flex-start;flex-direction:column}}
-@media(max-width:560px){.tools-library-hero{padding:52px 0}.tool-library-grid,.planned-category-grid{grid-template-columns:1fr}.section-heading-row{align-items:flex-start;flex-direction:column}.status-badge{white-space:normal;text-align:center}.category-tool-actions{align-items:stretch;flex-direction:column}.category-tool-actions .btn,.toolkit-download-card .btn{width:100%;white-space:normal}.tool-library-card,.planned-category-card{padding:19px}.toolkit-download-card{padding:20px}.planned-card-top{align-items:flex-start}.planned-card-top .status-badge{flex:none}.tools-library-hero,.tool-library-card,.planned-category-card,.toolkit-download-card{overflow-wrap:anywhere}}
+/* =========================================================
+   SPEND TALES
+   Global Procurement Tools Library
+   ========================================================= */
+
+
+/* -------------------------
+   HERO
+   ------------------------- */
+
+.tools-library-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 76px 0;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 88% 10%,
+      rgba(103, 216, 189, 0.20),
+      transparent 30%
+    ),
+    linear-gradient(
+      125deg,
+      #092c25 0%,
+      #075244 62%,
+      #08745e 100%
+    );
+}
+
+.tools-library-hero::after {
+  content: "";
+  position: absolute;
+  top: -260px;
+  right: -160px;
+
+  width: 600px;
+  height: 600px;
+
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 90px rgba(255, 255, 255, 0.025),
+    0 0 0 180px rgba(255, 255, 255, 0.018);
+
+  pointer-events: none;
+}
+
+.tools-hero-grid {
+  position: relative;
+  z-index: 2;
+
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.tools-library-hero h1 {
+  margin: 10px 0 16px;
+
+  font-size: clamp(46px, 6vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.tools-library-lede {
+  max-width: 760px;
+  margin: 0;
+
+  color: #e5f1ed;
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.tools-library-support {
+  max-width: 760px;
+  margin: 15px 0 0;
+
+  color: #bad4cb;
+  font-size: 15px;
+}
+
+
+/* -------------------------
+   HERO SUMMARY PANEL
+   ------------------------- */
+
+.tools-hero-panel {
+  padding: 25px;
+
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+
+  background: rgba(255, 255, 255, 0.07);
+
+  backdrop-filter: blur(8px);
+}
+
+.hero-panel-label {
+  display: block;
+
+  color: #c7f36b;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: 0.14em;
+}
+
+.hero-panel-number {
+  display: block;
+
+  margin-top: 6px;
+
+  color: #ffffff;
+
+  font-size: 64px;
+  line-height: 1;
+}
+
+.hero-panel-title {
+  display: block;
+
+  margin-top: 7px;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.tools-hero-panel p {
+  margin-bottom: 0;
+
+  color: #c9dcd5;
+  font-size: 13px;
+}
+
+
+/* -------------------------
+   SECTION HEADER
+   ------------------------- */
+
+.section-heading-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 30px;
+}
+
+.section-heading-row h2 {
+  margin-bottom: 3px;
+}
+
+.category-kicker {
+  margin: 0;
+
+  color: #08745e;
+
+  font-size: 12px;
+  font-weight: 900;
+
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.section-description {
+  max-width: 780px;
+  margin: 13px 0 0;
+
+  color: #64716b;
+  font-size: 14px;
+}
+
+
+/* -------------------------
+   STATUS BADGES
+   ------------------------- */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 7px 10px;
+
+  border-radius: 999px;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+
+  white-space: nowrap;
+}
+
+.status-live {
+  color: #075a48;
+  background: #dff5ed;
+}
+
+.status-planned {
+  color: #68635b;
+  background: #ece9e2;
+}
+
+
+/* -------------------------
+   TOOL GRID
+   ------------------------- */
+
+.tool-library-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 15px;
+
+  margin-top: 27px;
+}
+
+.tool-library-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  min-height: 238px;
+  padding: 21px;
+
+  border: 1px solid #dbe4de;
+  border-radius: 19px;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 9px 26px rgba(9, 44, 37, 0.045);
+
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    border-color 180ms ease;
+}
+
+.tool-library-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #93c7b8;
+
+  box-shadow:
+    0 17px 37px rgba(9, 44, 37, 0.09);
+}
+
+.tool-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.tool-number {
+  color: #08745e;
+
+  font-size: 11px;
+  font-weight: 900;
+
+  letter-spacing: 0.10em;
+}
+
+.tool-status {
+  padding: 5px 8px;
+
+  border-radius: 999px;
+
+  color: #075a48;
+  background: #e2f4ed;
+
+  font-size: 9px;
+  font-weight: 900;
+
+  text-transform: uppercase;
+}
+
+.tool-library-card h3 {
+  margin: 17px 0 8px;
+
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.tool-library-card p {
+  margin: 0;
+
+  color: #64716b;
+  font-size: 13px;
+
+  line-height: 1.58;
+}
+
+.tool-use {
+  margin-top: auto;
+  padding-top: 15px;
+
+  color: #4c625a;
+
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+/* -------------------------
+   CATEGORY ACTIONS
+   ------------------------- */
+
+.category-tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  margin: 24px 0 0;
+}
+
+
+/* -------------------------
+   EXCEL TOOLKIT
+   ------------------------- */
+
+.toolkit-download-card {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+
+  gap: 28px;
+  align-items: center;
+
+  margin-top: 30px;
+  padding: 28px;
+
+  border-radius: 23px;
+
+  color: #ffffff;
+
+  background:
+    linear-gradient(
+      135deg,
+      #092c25,
+      #08745e
+    );
+
+  box-shadow:
+    0 18px 44px rgba(9, 44, 37, 0.13);
+}
+
+.toolkit-eyebrow {
+  color: #79e4c8;
+}
+
+.toolkit-download-card h3 {
+  margin: 7px 0 8px;
+
+  font-size: 26px;
+}
+
+.toolkit-download-card p {
+  max-width: 740px;
+  margin: 0;
+
+  color: #d3e6df;
+
+  font-size: 13px;
+}
+
+.toolkit-items {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 7px;
+
+  margin-top: 16px;
+}
+
+.toolkit-items span {
+  padding: 6px 9px;
+
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 999px;
+
+  color: #e3f0eb;
+  background: rgba(255, 255, 255, 0.07);
+
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.toolkit-download-action {
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+.toolkit-download-button {
+  width: 100%;
+
+  justify-content: center;
+
+  text-align: center;
+}
+
+.toolkit-download-action small {
+  color: #bcd4cc;
+
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+
+/* -------------------------
+   PLANNED CATEGORIES
+   ------------------------- */
+
+.planned-intro {
+  max-width: 800px;
+
+  color: #64716b;
+
+  font-size: 14px;
+}
+
+.planned-category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 15px;
+
+  margin-top: 25px;
+}
+
+.planned-category-card {
+  padding: 21px;
+
+  border: 1px solid #dbe4de;
+  border-radius: 19px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #ffffff,
+      #fafbf9
+    );
+}
+
+.planned-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 15px;
+}
+
+.planned-category-card h3 {
+  margin: 4px 0;
+
+  font-size: 22px;
+}
+
+.planned-category-type {
+  color: #08745e;
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.planned-category-card p {
+  color: #64716b;
+
+  font-size: 12px;
+}
+
+.planned-category-card ul {
+  margin: 15px 0 0;
+  padding-left: 18px;
+
+  color: #596861;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+}
+
+
+/* -------------------------
+   BACK TO TOP
+   ------------------------- */
+
+.tools-back-top {
+  position: fixed;
+
+  right: 22px;
+  bottom: 22px;
+
+  z-index: 70;
+
+  padding: 10px 14px;
+
+  border-radius: 999px;
+
+  color: #ffffff;
+  background: #092c25;
+
+  font-size: 12px;
+  font-weight: 900;
+
+  box-shadow:
+    0 9px 26px rgba(0, 0, 0, 0.16);
+}
+
+
+/* -------------------------
+   ACCESSIBILITY
+   ------------------------- */
+
+.tool-library-card:focus-within,
+.category-tool-actions a:focus-visible,
+.toolkit-download-action a:focus-visible,
+.tools-back-top:focus-visible {
+  outline: 3px solid #c7f36b;
+  outline-offset: 3px;
+}
+
+
+/* -------------------------
+   TABLET
+   ------------------------- */
+
+@media (max-width: 900px) {
+
+  .tools-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tools-hero-panel {
+    max-width: 560px;
+  }
+
+  .tool-library-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .planned-category-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .planned-category-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .toolkit-download-card {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* -------------------------
+   MOBILE
+   ------------------------- */
+
+@media (max-width: 620px) {
+
+  .tools-library-hero {
+    padding: 58px 0;
+  }
+
+  .tools-library-hero h1 {
+    font-size: 44px;
+  }
+
+  .tools-library-lede {
+    font-size: 17px;
+  }
+
+  .section-heading-row {
+    flex-direction: column;
+  }
+
+  .tool-library-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .planned-category-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .planned-category-card:last-child {
+    grid-column: auto;
+  }
+
+  .category-tool-actions {
+    flex-direction: column;
+  }
+
+  .category-tool-actions .btn {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .toolkit-download-card {
+    padding: 21px;
+  }
+
+  .toolkit-download-card h3 {
+    font-size: 22px;
+  }
+
+  .tools-back-top {
+    right: 14px;
+    bottom: 14px;
+  }
+
+}
