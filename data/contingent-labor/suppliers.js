@@ -1,1 +1,20 @@
-window.ST_SUPPLIERS={staffing:[['Randstad','Global staffing group'],['Adecco Group','Global staffing group'],['ManpowerGroup','Global staffing group'],['Allegis Group','Specialized global staffing ecosystem'],['Recruit Holdings','Global HR/staffing group']],msp:[['TAPFIN','Global MSP / CWM'],['Guidant Global','Global MSP / CWM'],['Randstad Enterprise','Global MSP / talent solutions'],['Pontoon','Global MSP / workforce solutions'],['Allegis Global Solutions','Global MSP'],['KellyOCG','External workforce solutions'],['AtriumWORKS','Specialist / modular MSP'],['Pinnacle Group','Diverse MSP / VMS integrator'],['Magnit','Integrated MSP + VMS']],vms:[['SAP Fieldglass','Enterprise VMS'],['Beeline','Enterprise / mid-market VMS'],['Workday VNDLY','Enterprise VMS'],['Magnit VMS','Integrated VMS']]};
+window.ST_SUPPLIERS=[
+{name:'Randstad',type:'Staffing',reach:'Global',cap:['Staffing','Professional','Digital'],logo:'https://www.randstad.co.uk/themes/custom/bluex/src/assets/img/randstad-logo.png'},
+{name:'The Adecco Group',type:'Staffing',reach:'Global',cap:['Staffing','Akkodis','LHH'],logo:'https://adeccogroup.it/wp-content/uploads/2017/02/LogoAdeccoGroup255x58.png'},
+{name:'ManpowerGroup',type:'Staffing',reach:'Global',cap:['Manpower','Experis','Talent Solutions'],logo:'https://www.manpower.com/-/jssmedia/project/manpowergroup/manpower/manpower-us/logos/mpg_logo_rgb_stk.png'},
+{name:'Allegis Group',type:'Staffing',reach:'Global',cap:['Staffing','Technology','Professional'],logo:''},
+{name:'Recruit Holdings',type:'Staffing',reach:'Global',cap:['Staffing','Recruitment platforms'],logo:''},
+{name:'TAPFIN',type:'MSP/CWM',reach:'Global',cap:['MSP','SOW','Analytics'],logo:'https://sites.manpowergroup.co.uk/hubfs/TS_TAPFIN_Logo_RGB_HOR.png'},
+{name:'Guidant Global',type:'MSP/CWM',reach:'Global',cap:['MSP','Direct sourcing','SOW'],logo:'https://www.guidantglobal.com/site-assets/images/guidant_global_logo.png'},
+{name:'Randstad Enterprise',type:'MSP/CWM',reach:'Global',cap:['MSP','Talent solutions','Direct sourcing'],logo:''},
+{name:'Pontoon',type:'MSP/CWM',reach:'Global',cap:['MSP','Workforce solutions'],logo:''},
+{name:'Allegis Global Solutions',type:'MSP/CWM',reach:'Global',cap:['MSP','Direct sourcing','Services procurement'],logo:''},
+{name:'KellyOCG',type:'MSP/CWM',reach:'Multi-region',cap:['MSP','Direct sourcing','Services procurement'],logo:''},
+{name:'AtriumWORKS',type:'MSP/CWM',reach:'Multi-region',cap:['MSP','EOR/Payroll','Direct sourcing','IC compliance'],logo:'https://dpscriz4jc899.cloudfront.net/wp-content/uploads/2020/04/atrium-logo-for-blog.webp'},
+{name:'Pinnacle Group',type:'MSP/CWM',reach:'Multi-region',cap:['MSP','Payrolling','Technology implementation'],logo:''},
+{name:'Magnit',type:'MSP/CWM',reach:'Global',cap:['MSP','VMS','Analytics'],logo:''},
+{name:'SAP Fieldglass',type:'VMS',reach:'Global',cap:['VMS','Contingent workforce','Services procurement'],logo:'https://www.fieldglass.eu/SAP_Fieldglass_R_grad_blu.png'},
+{name:'Beeline',type:'VMS',reach:'Global',cap:['VMS','Extended workforce','Services'],logo:'https://www.beeline.com/hubfs/Beeline%20Logos/beeline-logo-vector.svg'},
+{name:'Workday VNDLY',type:'VMS',reach:'Global',cap:['VMS','SOW','Worker profiles'],logo:'https://media.mktg.workday.com/is/image/workday/logo-vndly?fmt=png-alpha'},
+{name:'Magnit VMS',type:'VMS',reach:'Global',cap:['VMS','Integrated workforce platform'],logo:''}
+];
